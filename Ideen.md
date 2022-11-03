@@ -1,1 +1,4 @@
 - Objekete in Kamera halten -> Szene wechseln und Sound abspielen
+- Objekterkennug (Verkehrsschilder): https://www.geeksforgeeks.org/detect-an-object-with-opencv-python/
+- Instrument (wie Piano/Schlagzeug)
+- 
