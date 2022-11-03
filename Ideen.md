@@ -1,0 +1,1 @@
+- Objekete in Kamera halten -> Szene wechseln und Sound abspielen
